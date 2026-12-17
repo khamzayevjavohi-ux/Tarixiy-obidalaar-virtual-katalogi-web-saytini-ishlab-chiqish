@@ -19,7 +19,7 @@ const fill=(select,first,values)=>select.replaceChildren(new Option(first,""),..
 fill($("type"),"Barcha turlar",monuments.map(m=>m.type)); fill($("city"),"Barcha joylar",monuments.map(m=>m.city)); $("count").textContent=monuments.length;
 function card(m){
  const c=el("article","card"), thumb=el("div","thumb");
- if(m.img){const img=el("img");img.src=m.img;img.alt=m.name;thumb.append(img);}else thumb.textContent=m.icon;
+ if(m.img){const img=el("img");img.src=m.img;img.alt=m.name;thumb.append(img);} else thumb.textContent=m.icon;
  const body=el("div","body"), more=el("button","btn","Batafsil"); more.onclick=()=>openDialog(m);
  const star=el("button","star","★"); star.title="Tanlanganlarga qo‘shish"; star.setAttribute("aria-pressed",favs.includes(m.id));
  star.onclick=()=>{favs=favs.includes(m.id)?favs.filter(i=>i!==m.id):[...favs,m.id];saveFavs();render();};
