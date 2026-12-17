@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tarixiy obidalar virtual katalogi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <strong class="logo">Obidalar katalogi</strong>
+    <nav><a href="#katalog">Katalog</a><a href="#xronologiya">Xronologiya</a><a href="#aloqa">Aloqa</a></nav>
+  </header>
+  <section class="hero">
+    <h1>Oʻzbekistonning tarixiy obidalari virtual katalogi</h1>
+    <p>Qidiring, saralang va <span id="count">0</span> ta yodgorlik haqida batafsil oʻqing.</p>
+    <a class="btn" href="#katalog">Katalogni ochish</a>
+  </section>
+  <main>
+    <section id="katalog">
+      <h2>Katalog</h2>
+      <div class="tools">
+        <input id="search" type="search" placeholder="Nomi boʻyicha qidirish" aria-label="Qidirish">
+        <select id="type" aria-label="Turi"></select>
+        <select id="city" aria-label="Shahar"></select>
+        <select id="sort" aria-label="Saralash"><option value="name">Nomi boʻyicha</option><option value="old">Qadimiylari birinchi</option><option value="new">Yangilari birinchi</option></select>
+        <button id="unesco" class="chip" aria-pressed="false">YuNESKO</button>
+        <button id="favOnly" class="chip" aria-pressed="false">★ Tanlanganlar: <span id="favCount">0</span></button>
+      </div>
+      <div id="cards" class="grid"></div>
+      <p id="empty" hidden>Hech narsa topilmadi.</p>
+    </section>
+    <section id="xronologiya"><h2>Xronologiya</h2><ol id="timeline"></ol></section>
+  </main>
+  <dialog id="dialog"><h3 id="dTitle"></h3><p><small id="dMeta"></small></p><p id="dText"></p><p><a id="dMap" target="_blank" rel="noopener">Xaritada koʻrish</a></p><button class="btn" id="close">Yopish</button></dialog>
+  <footer id="aloqa">Maʼlumotlar oʻquv maqsadida tayyorlangan; aniq sanalarni rasmiy manbalar bilan tekshiring · Aloqa: [elektron pochta]</footer>
+  <script src="script.js"></script>
+</body>
+</html>
